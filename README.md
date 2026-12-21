@@ -2,42 +2,6 @@
 
 닌텐도 스위치용 Minecraft를 처음 시작하는 사람을 위한 가이드입니다. **월드 만들기 → 나무 캐기 → 제작대 → 양과 침대 → 도구 → 상자와 화로 → 작은 집** 순서로 따라 해 보세요. 화면과 버튼 배치는 게임 버전이나 설정에 따라 조금 다를 수 있습니다.
 
-<!-- official-images:start -->
-## 공식 참고 이미지
-
-공식 사이트에서 내려받은 이미지입니다. 스위치 버튼과 게임 화면의 세부 모습은 버전에 따라 다를 수 있습니다.
-
-![닌텐도 공식 Joy-Con 앞면](minecraft_guide_images/official/joycon_front.jpg)
-
-*닌텐도 공식 Joy-Con 앞면*
-
-![닌텐도 공식 Joy-Con 뒷면](minecraft_guide_images/official/joycon_back.jpg)
-
-*닌텐도 공식 Joy-Con 뒷면*
-
-![닌텐도 공식 Joy-Con 하나를 가로로 잡은 모습](minecraft_guide_images/official/joycon_horizontal.png)
-
-*닌텐도 공식 Joy-Con 하나를 가로로 잡은 모습*
-
-![닌텐도 공식 Joy-Con 두 개를 양손으로 잡은 모습](minecraft_guide_images/official/joycon_pair.png)
-
-*닌텐도 공식 Joy-Con 두 개를 양손으로 잡은 모습*
-
-![마인크래프트 공식 배고픔 표시](minecraft_guide_images/official/hunger.jpg)
-
-*마인크래프트 공식 배고픔 표시*
-
-![마인크래프트 공식 수중 공기 방울](minecraft_guide_images/official/oxygen.jpg)
-
-*마인크래프트 공식 수중 공기 방울*
-
-![마인크래프트 공식 침대 화면](minecraft_guide_images/official/bed.jpg)
-
-*마인크래프트 공식 침대 화면*
-
-출처: [Nintendo Joy-Con 안내](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/), [Nintendo Joy-Con 잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html), [Minecraft 체력 안내](https://www.minecraft.net/en-us/article/health-minecraft), [Minecraft 침대 화면](https://feedback.minecraft.net/hc/en-us/articles/17540689688589-Minecraft-Beta-Preview-1-20-20-21).
-<!-- official-images:end -->
-
 ## 1. 새 월드 만들기
 
 ![새 월드를 만드는 화면](minecraft_guide_images/switch/world.jpg)
@@ -50,9 +14,17 @@
 
 ## 2. 스위치 기본 조작
 
-![스위치 컨트롤러 조작 설명 그림](minecraft_guide_images/switch_controller.svg)
+![닌텐도 공식 Joy-Con 앞면](minecraft_guide_images/official/joycon_front.jpg)
 
-*설명용 배치도입니다. L과 ZL은 별개의 버튼이며 ZL은 L 뒤쪽에 있습니다. 정확한 앞·뒷면과 잡는 모습은 [닌텐도 공식 Joy-Con 배치도](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/)와 [잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html)을 확인하세요. 마인크래프트에서는 Joy-Con 한 쌍을 사용합니다.*
+*닌텐도 공식 앞면 그림에서 왼쪽 위 1번은 L, 오른쪽 위 7번은 R입니다.*
+
+![닌텐도 공식 Joy-Con 뒷면](minecraft_guide_images/official/joycon_back.jpg)
+
+*뒷면 그림에서 1번은 ZL, 2번은 ZR입니다. [닌텐도 공식 배치도](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/)*
+
+![닌텐도 공식 Joy-Con 두 개를 잡는 모습](minecraft_guide_images/official/joycon_pair.png)
+
+*마인크래프트는 Joy-Con 두 개를 양손에 잡거나 본체에 끼워 사용합니다. [닌텐도 공식 잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html)*
 
 아래는 일반적인 스위치 기본 설정입니다. **ZL / ZR**은 컨트롤러 뒤쪽의 큰 버튼이고 **L / R**은 위쪽의 작은 버튼입니다. 스틱을 누른다는 말은 스틱을 기울이는 것이 아니라 딸깍 소리가 나도록 안쪽으로 누르는 뜻입니다.
 
@@ -88,7 +60,7 @@
 
 ### 배고픔: 고기 모양
 
-![스위치 화면의 배고픔 표시](minecraft_guide_images/switch/wood.jpg)
+![마인크래프트 공식 배고픔 표시](minecraft_guide_images/official/hunger.jpg)
 
 *화면 아래 오른쪽의 고기 모양이 줄어들면 음식을 먹을 때입니다.*
 
@@ -100,9 +72,9 @@
 
 ### 물속: 파란 공기 방울
 
-![물속 공기 방울 표시를 나타낸 설명 그림](minecraft_guide_images/tips/oxygen.svg)
+![마인크래프트 공식 물속 공기 방울 표시](minecraft_guide_images/official/oxygen.jpg)
 
-*머리가 물속에 잠기면 화면 아래 배고픔 표시 위에 공기 방울이 나타납니다. 이해를 돕기 위한 그림이며 실제 화면과 다릅니다.*
+*머리가 물속에 잠기면 화면 아래 배고픔 표시 위에 공기 방울이 나타납니다. [마인크래프트 공식 체력 설명](https://www.minecraft.net/en-us/article/health-minecraft)*
 
 - 물속에 머무르면 방울이 줄어듭니다. **모두 사라지기 전에** 수면으로 올라가 숨을 쉬세요. 방울이 모두 없어지면 익사 피해를 입습니다.
 - 물속에서 위로 올라가려면 `A`를 길게 눌러 수면으로 이동합니다. 수면 방향을 살피고 머리가 물 위로 나오도록 하세요.
@@ -177,9 +149,9 @@
 
 ![양털과 판자로 침대를 만드는 화면](minecraft_guide_images/switch/bed.jpg)
 
-![놓인 침대와 상자의 스위치 게임 화면](minecraft_guide_images/switch/chest.jpg)
+![마인크래프트 공식 침대 화면](minecraft_guide_images/official/bed.jpg)
 
-*상자 옆의 하얀 물건이 침대입니다. 침대 색은 사용하는 양털 색에 따라 다릅니다.*
+*침대 색은 사용하는 양털 색에 따라 다릅니다. [마인크래프트 공식 이미지 출처](https://feedback.minecraft.net/hc/en-us/articles/17540689688589-Minecraft-Beta-Preview-1-20-20-21)*
 
 1. 제작대를 열어 **같은 색 양털 3개와 판자 3개**로 침대를 만듭니다.
 2. 침대를 빠른 선택 칸에 넣고 땅을 바라보며 `ZL`로 놓습니다. 침대가 놓일 만큼 바닥에 공간이 필요합니다.

@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Download official images and add successful downloads to the guide."""
+"""Download official reference images used in the guide."""
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
-import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,25 +48,7 @@ def main():
         except (HTTPError, URLError, TimeoutError, OSError, ValueError) as exc:
             failures.append(label)
             print(f'실패: {label} — {exc}', file=sys.stderr)
-    # Keep any previously downloaded valid image when a later retry fails.
-    found = []
-    for key, _, label in IMAGES:
-        for ext in ('.png', '.jpg', '.gif', '.webp'):
-            file = OUT / (key + ext)
-            if file.is_file() and image_ext(file.read_bytes()) == ext:
-                found.append((label, file.relative_to(ROOT).as_posix()))
-                break
-    guide = README.read_text(encoding='utf-8')
-    guide = re.sub(r'\n*' + re.escape(BEGIN) + r'.*?' + re.escape(END) + r'\n*', '\n\n', guide, flags=re.S)
-    if found:
-        block = BEGIN + '\n## 공식 참고 이미지\n\n공식 사이트에서 내려받은 이미지입니다. 스위치 버튼과 게임 화면의 세부 모습은 버전에 따라 다를 수 있습니다.\n\n'
-        block += '\n\n'.join(f'![{label}]({path})\n\n*{label}*' for label, path in found)
-        block += '\n\n출처: [Nintendo Joy-Con 안내](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/), [Nintendo Joy-Con 잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html), [Minecraft 체력 안내](https://www.minecraft.net/en-us/article/health-minecraft), [Minecraft 침대 화면](https://feedback.minecraft.net/hc/en-us/articles/17540689688589-Minecraft-Beta-Preview-1-20-20-21).\n' + END + '\n\n'
-        marker = '## 1. 새 월드 만들기'
-        if marker not in guide:
-            raise SystemExit('README의 삽입 위치를 찾지 못했습니다. 이미지는 저장되었지만 문서는 수정하지 않았습니다.')
-        guide = guide.replace(marker, block + marker, 1)
-        README.write_text(guide, encoding='utf-8')
+    # README links are maintained in their relevant sections; never append a gallery.
     print(f'\n완료: 이번 실행 성공 {len(downloaded)}개, 실패 {len(failures)}개. 기존 안내 그림은 유지됩니다.')
     if failures:
         print('실패한 항목은 사이트 접근 제한일 수 있습니다. 다시 실행해도 됩니다.', file=sys.stderr)
