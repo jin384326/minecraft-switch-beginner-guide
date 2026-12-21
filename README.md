@@ -2,6 +2,42 @@
 
 닌텐도 스위치용 Minecraft를 처음 시작하는 사람을 위한 가이드입니다. **월드 만들기 → 나무 캐기 → 제작대 → 양과 침대 → 도구 → 상자와 화로 → 작은 집** 순서로 따라 해 보세요. 화면과 버튼 배치는 게임 버전이나 설정에 따라 조금 다를 수 있습니다.
 
+<!-- official-images:start -->
+## 공식 참고 이미지
+
+공식 사이트에서 내려받은 이미지입니다. 스위치 버튼과 게임 화면의 세부 모습은 버전에 따라 다를 수 있습니다.
+
+![닌텐도 공식 Joy-Con 앞면](minecraft_guide_images/official/joycon_front.jpg)
+
+*닌텐도 공식 Joy-Con 앞면*
+
+![닌텐도 공식 Joy-Con 뒷면](minecraft_guide_images/official/joycon_back.jpg)
+
+*닌텐도 공식 Joy-Con 뒷면*
+
+![닌텐도 공식 Joy-Con 하나를 가로로 잡은 모습](minecraft_guide_images/official/joycon_horizontal.png)
+
+*닌텐도 공식 Joy-Con 하나를 가로로 잡은 모습*
+
+![닌텐도 공식 Joy-Con 두 개를 양손으로 잡은 모습](minecraft_guide_images/official/joycon_pair.png)
+
+*닌텐도 공식 Joy-Con 두 개를 양손으로 잡은 모습*
+
+![마인크래프트 공식 배고픔 표시](minecraft_guide_images/official/hunger.jpg)
+
+*마인크래프트 공식 배고픔 표시*
+
+![마인크래프트 공식 수중 공기 방울](minecraft_guide_images/official/oxygen.jpg)
+
+*마인크래프트 공식 수중 공기 방울*
+
+![마인크래프트 공식 침대 화면](minecraft_guide_images/official/bed.jpg)
+
+*마인크래프트 공식 침대 화면*
+
+출처: [Nintendo Joy-Con 안내](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/), [Nintendo Joy-Con 잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html), [Minecraft 체력 안내](https://www.minecraft.net/en-us/article/health-minecraft), [Minecraft 침대 화면](https://feedback.minecraft.net/hc/en-us/articles/17540689688589-Minecraft-Beta-Preview-1-20-20-21).
+<!-- official-images:end -->
+
 ## 1. 새 월드 만들기
 
 ![새 월드를 만드는 화면](minecraft_guide_images/switch/world.jpg)
