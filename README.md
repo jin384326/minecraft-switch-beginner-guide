@@ -14,25 +14,9 @@
 
 ## 2. 스위치 기본 조작
 
-![닌텐도 공식 Joy-Con 앞면 배치도](https://assets.nintendo.com.au/image/upload/f_auto/q_auto/v1688092395/NAL/Support/switch_joycon_front_diagram)
+![스위치 컨트롤러 조작 설명 그림](minecraft_guide_images/switch_controller.svg)
 
-*닌텐도 공식 앞면 그림: 왼쪽 위의 **1번이 L**, 오른쪽 위의 **7번이 R**입니다.*
-
-![닌텐도 공식 Joy-Con 뒷면 배치도](https://assets.nintendo.com.au/image/upload/f_auto/q_auto/v1688092395/NAL/Support/switch_joycon_back_diagram)
-
-*닌텐도 공식 뒷면 그림: **1번이 ZL**, **2번이 ZR**입니다. 마인크래프트에서 L/R은 아이템 선택, ZL은 사용·설치, ZR은 캐기·공격에 쓰입니다.*
-
-[닌텐도 공식 Joy-Con 배치도 원본 보기](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/) — 이미지는 인터넷 연결이 필요합니다.
-
-**Joy-Con을 가로로 잡는 모습**
-
-![Joy-Con 하나를 가로로 잡은 닌텐도 공식 그림](https://www.nintendo.com/eu/media/download_import/hac_lineart_hands_joycon_left_large.png)
-
-*Joy-Con 한 개를 가로로 잡는 모습입니다. 이 잡는 방식은 게임마다 지원 여부가 다르며, 스위치판 마인크래프트는 스틱과 버튼이 부족해 Joy-Con 한 개만으로 플레이할 수 없습니다.*
-
-![Joy-Con 두 개를 양손으로 잡은 닌텐도 공식 그림](https://www.nintendo.com/eu/media/download_import/hac_lineart_hands_joycon_both_small.png)
-
-*마인크래프트는 Joy-Con 두 개를 양손에 잡거나 본체에 끼워 사용하세요. 그림 출처: [닌텐도 공식 잡는 방법 안내](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html).*
+*설명용 배치도입니다. L과 ZL은 별개의 버튼이며 ZL은 L 뒤쪽에 있습니다. 정확한 앞·뒷면과 잡는 모습은 [닌텐도 공식 Joy-Con 배치도](https://www.nintendo.com/au/support/articles/joy-con-controller-diagram/)와 [잡는 방법](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Hold-the-Joy-Con-Single-and-Multiplayer--1516275.html)을 확인하세요. 마인크래프트에서는 Joy-Con 한 쌍을 사용합니다.*
 
 아래는 일반적인 스위치 기본 설정입니다. **ZL / ZR**은 컨트롤러 뒤쪽의 큰 버튼이고 **L / R**은 위쪽의 작은 버튼입니다. 스틱을 누른다는 말은 스틱을 기울이는 것이 아니라 딸깍 소리가 나도록 안쪽으로 누르는 뜻입니다.
 
@@ -68,9 +52,9 @@
 
 ### 배고픔: 고기 모양
 
-![마인크래프트 공식 배고픔 표시 이미지](https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Health_Hunger.jpg?v=1718377953250)
+![스위치 화면의 배고픔 표시](minecraft_guide_images/switch/wood.jpg)
 
-*고기 모양이 줄어들면 음식을 먹을 때입니다. 위 이미지는 마인크래프트 공식 설명 자료이며 스위치 화면과 세부 모습은 다를 수 있습니다.*
+*화면 아래 오른쪽의 고기 모양이 줄어들면 음식을 먹을 때입니다.*
 
 1. 익힌 고기나 빵을 빠른 선택 칸에 넣습니다.
 2. `L` / `R`로 음식을 선택합니다.
@@ -80,9 +64,9 @@
 
 ### 물속: 파란 공기 방울
 
-![마인크래프트 공식 수중 호흡 방울 확대 이미지](https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Health_bubbles_closeup.jpg?v=1718377870791)
+![물속 공기 방울 표시를 나타낸 설명 그림](minecraft_guide_images/tips/oxygen.svg)
 
-*머리가 물속에 잠기면 화면 아래 배고픔 표시 위에 공기 방울이 나타납니다. 그림은 마인크래프트 공식 설명 자료입니다.*
+*머리가 물속에 잠기면 화면 아래 배고픔 표시 위에 공기 방울이 나타납니다. 이해를 돕기 위한 그림이며 실제 화면과 다릅니다.*
 
 - 물속에 머무르면 방울이 줄어듭니다. **모두 사라지기 전에** 수면으로 올라가 숨을 쉬세요. 방울이 모두 없어지면 익사 피해를 입습니다.
 - 물속에서 위로 올라가려면 `A`를 길게 눌러 수면으로 이동합니다. 수면 방향을 살피고 머리가 물 위로 나오도록 하세요.
@@ -157,9 +141,9 @@
 
 ![양털과 판자로 침대를 만드는 화면](minecraft_guide_images/switch/bed.jpg)
 
-![침대에서 잠자는 주민의 모습: 마인크래프트 공식 이미지](https://feedback.minecraft.net/hc/article_attachments/17540657849869)
+![놓인 침대와 상자의 스위치 게임 화면](minecraft_guide_images/switch/chest.jpg)
 
-*실제로 놓인 침대의 모습입니다. [마인크래프트 공식 페이지](https://feedback.minecraft.net/hc/en-us/articles/17540689688589-Minecraft-Beta-Preview-1-20-20-21)의 이미지이며 인터넷 연결이 필요합니다. 침대 색은 양털에 따라 다릅니다.*
+*상자 옆의 하얀 물건이 침대입니다. 침대 색은 사용하는 양털 색에 따라 다릅니다.*
 
 1. 제작대를 열어 **같은 색 양털 3개와 판자 3개**로 침대를 만듭니다.
 2. 침대를 빠른 선택 칸에 넣고 땅을 바라보며 `ZL`로 놓습니다. 침대가 놓일 만큼 바닥에 공간이 필요합니다.
